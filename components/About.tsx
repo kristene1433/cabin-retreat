@@ -49,20 +49,21 @@ export default function About() {
 
             <div className="space-y-4 text-gray-600 leading-relaxed">
               <p>
-                At Cabin Retreat, we don't just offer a place to stay – we provide exceptional hospitality. 
-                With three unique properties, we take pride in offering the best in comfort and style. 
-                Each home is designed with thoughtful attention to detail, ensuring you have everything 
-                you need for a relaxing stay.
+                Welcome to Cabin Retreat, where mountain living meets modern comfort. We're passionate 
+                about creating unforgettable experiences in some of the most beautiful locations nature 
+                has to offer. Each of our handpicked properties is designed to be your perfect escape 
+                from the everyday.
               </p>
               <p>
-                Our properties, located in prime mountain locations, offer both privacy and proximity to 
-                everything you want and need. Whether you're seeking a serene forest escape, a mountain 
-                retreat, or a cozy lodge surrounded by natural beauty, you'll find it here. More than 
-                just a rental, we deliver personal service that makes you feel at home from the moment 
-                you arrive.
+                From cozy forest hideaways to expansive lodges with panoramic mountain views, we've 
+                curated a collection of unique retreats that celebrate the natural beauty of the 
+                mountains. Every cabin is fully equipped with modern amenities while maintaining 
+                the rustic charm that makes mountain living so special.
               </p>
               <p>
-                Experience the difference – stay with us and discover true hospitality.
+                We believe in the power of nature to restore, inspire, and create lasting memories. 
+                Whether you're planning a romantic getaway, a family adventure, or a solo retreat, 
+                we're here to help you find your perfect mountain home away from home.
               </p>
             </div>
 
